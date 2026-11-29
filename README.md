@@ -7,7 +7,7 @@
 | **Tên nhóm** | Nhóm 2 |
 | **Tên dự án** | FocuSpace |
 | **GitHub Repository** | https://github.com/CaoLePhucThinh2203/FocuSpace |
-| **Video Demo** | https://www.youtube.com/watch?v=9J9uekvG_xA |
+| **Video Demo** | Desktop: https://youtu.be/Db-_b0yQZ2o · Mobile: https://youtu.be/tEsC3qfGHwo |
 | **Ngày nộp** | 18/11/2026 |
 
 ### Thành viên nhóm
@@ -193,6 +193,7 @@ docs(readme): ghi rõ quy trình GitHub và sprint S6 ở §1(c), §1(e) (#162)
 | ![Thư viện đồ vật](docs/images/screenshots/thu-vien-do-vat.jpg)<br>Thư viện – Đồ vật | ![Thư viện khung cảnh](docs/images/screenshots/thu-vien-khung-canh.jpg)<br>Thư viện – Khung cảnh |
 | ![Thống kê](docs/images/screenshots/thong-ke-co-du-lieu.jpg)<br>Thống kê (số liệu minh họa) | ![Tài khoản](docs/images/screenshots/tai-khoan.jpg)<br>Tài khoản |
 | ![Giới thiệu](docs/images/screenshots/gioi-thieu.jpg)<br>Giới thiệu & Liên hệ | ![Thống kê khi chưa đăng nhập](docs/images/screenshots/thong-ke.jpg)<br>Thống kê khi chưa đăng nhập |
+| ![Trang 404](docs/images/screenshots/trang-404.webp)<br>Trang 404 khi đường dẫn không tồn tại | |
 
 ### (b) Sử dụng Tailwind CSS
 
@@ -226,9 +227,12 @@ Tailwind CSS 4 cài bằng plugin `@tailwindcss/vite` trong `frontend/vite.confi
 | Chọn khoảng thời gian Thống kê | 7 ngày, 30 ngày, toàn bộ; nút Thử lại khi lỗi | `areas/bedroom/pages/Stats.tsx` | Tuấn Lộc |
 | Menu mobile | Thu gọn điều hướng thành nút menu trên điện thoại | `areas/study/components/SiteNav.tsx` | Phúc Thịnh |
 
-![Phòng đã đầy](docs/images/screenshots/tinh-nang-phong-day.png)
-
-*Đặt đủ 25 đồ vật trong một phòng: không thêm được nữa, hiện thông báo “Phòng đã đầy — hãy xóa bớt đồ để thêm mới”.*
+| | |
+|:---:|:---:|
+| <img src="docs/images/screenshots/tinh-nang-khay-am-thanh.webp" alt="Khay đồ vật phát âm thanh" width="400"><br>Khay "Đồ vật phát âm thanh": kéo đồ vật vào phòng | <img src="docs/images/screenshots/tinh-nang-khay-trang-tri.webp" alt="Khay đồ vật trang trí" width="400"><br>Khay "Đồ vật trang trí" |
+| <img src="docs/images/screenshots/tinh-nang-bang-am-luong.webp" alt="Bảng âm lượng" width="400"><br>Bảng âm lượng: âm lượng tổng và từng nguồn | <img src="docs/images/screenshots/tinh-nang-popover-do-vat.webp" alt="Popover Đồng hồ Pomodoro" width="400"><br>Popover đồ vật: bật/tắt, chỉnh âm, điều khiển Pomodoro |
+| <img src="docs/images/screenshots/tinh-nang-khung-canh.webp" alt="Khay Khung cảnh" width="400"><br>Khay Khung cảnh ở Sân vườn: đổi 5 cảnh | <img src="docs/images/screenshots/tinh-nang-form-bao-loi.webp" alt="Form báo lỗi" width="400"><br>Form Tài khoản báo lỗi ngay khi nhập |
+| <img src="docs/images/screenshots/tinh-nang-hop-thoai-hop-nhat.webp" alt="Hộp thoại hợp nhất" width="400"><br>Hộp thoại "Giữ căn phòng nào?" khi đăng nhập | <img src="docs/images/screenshots/tinh-nang-phong-day.webp" alt="Phòng đã đầy" width="400"><br>Đủ 25 đồ vật: báo "Phòng đã đầy" |
 
 Các tương tác được kiểm thử E2E bằng Playwright, mỗi use case một file `frontend/e2e/ucXX-*.spec.ts`; quy tắc nghiệp vụ (đặt đồ, Pomodoro, hẹn giờ ngủ, chuyển phòng) có unit test Vitest.
 
@@ -240,13 +244,21 @@ Các tương tác được kiểm thử E2E bằng Playwright, mỗi use case m�
 
 E2E responsive (L11, [#102](https://github.com/CaoLePhucThinh2203/FocuSpace/issues/102)) kiểm tra 6 trang ở 375, 768, 1280 px không bị cuộn ngang.
 
-| | |
-|:---:|:---:|
-| ![Điện thoại: Trang chủ](docs/images/screenshots/mobile-trang-chu.jpg)<br>Trang chủ trên điện thoại | ![Điện thoại: Thư viện](docs/images/screenshots/mobile-thu-vien.jpg)<br>Thư viện trên điện thoại |
+**Điện thoại (375 px)**
 
-| | |
-|:---:|:---:|
-| ![Tablet: Trang chủ](docs/images/screenshots/tablet-trang-chu.jpg)<br>Trang chủ ở 768 px (tablet) | ![Tablet: Thư viện](docs/images/screenshots/tablet-thu-vien.jpg)<br>Thư viện ở 768 px (tablet) |
+| | | |
+|:---:|:---:|:---:|
+| <img src="docs/images/screenshots/mobile-trang-chu.jpg" alt="Điện thoại: Trang chủ" width="240"><br>Trang chủ | <img src="docs/images/screenshots/mobile-thu-vien.jpg" alt="Điện thoại: Thư viện" width="240"><br>Thư viện | <img src="docs/images/screenshots/mobile-menu.webp" alt="Điện thoại: menu thu gọn" width="240"><br>Menu thu gọn |
+
+<img src="docs/images/screenshots/gop-y-nhan-nut-dien-thoai.webp" alt="Điện thoại: Căn phòng" width="720">
+
+*Căn phòng trên điện thoại cầm dọc: trang tự xoay ngang, nút thanh công cụ có nhãn chữ (ảnh đã xoay lại cho dễ xem).*
+
+**Tablet (768 px)**
+
+| | | |
+|:---:|:---:|:---:|
+| <img src="docs/images/screenshots/tablet-trang-chu.jpg" alt="Tablet: Trang chủ" width="260"><br>Trang chủ | <img src="docs/images/screenshots/tablet-thu-vien.jpg" alt="Tablet: Thư viện" width="260"><br>Thư viện | <img src="docs/images/screenshots/gop-y-nhan-nut-tablet.webp" alt="Tablet: Căn phòng" width="260"><br>Căn phòng – Sân vườn |
 
 ---
 
@@ -474,9 +486,9 @@ Nhóm nhận góp ý theo 2 đợt, tổng 21 góp ý; mỗi góp ý có quyết
 
 | | |
 |:---:|:---:|
-| ![Mèo đổi màu lông](docs/images/screenshots/gop-y-meo-mau-long.png)<br>Góp ý 1: popover mèo có 3 màu lông Cam, Xám tro, Kem | ![Pomodoro nhịp học](docs/images/screenshots/gop-y-pomodoro.png)<br>Góp ý 4, 5: Pomodoro theo vòng, 4 nhịp học, nút Bắt đầu, Đặt lại vòng |
-| ![Hẹn giờ ngủ](docs/images/screenshots/gop-y-hen-gio-ngu.png)<br>Góp ý 6: Hẹn giờ ngủ chọn mức Tắt/15/30/60 phút rồi bấm Bắt đầu | ![Cảnh Thành phố và nhạc Lo-fi](docs/images/screenshots/gop-y-thanh-pho-lofi.png)<br>Góp ý 8, 10: cảnh Thành phố buổi tối, tai nghe phát nhạc Lo-fi chọn bài |
-| ![Tuyết rơi ở Phòng ngủ](docs/images/screenshots/gop-y-tuyet-roi-phong-ngu.png)<br>Góp ý 7 (không làm cảnh mới): cửa sổ Phòng ngủ đã có thời tiết Tuyết rơi | |
+| <img src="docs/images/screenshots/gop-y-meo-mau-long.png" alt="Mèo đổi màu lông" width="400"><br>Góp ý 1: popover mèo có 3 màu lông Cam, Xám tro, Kem | <img src="docs/images/screenshots/gop-y-pomodoro.png" alt="Pomodoro nhịp học" width="400"><br>Góp ý 4, 5: Pomodoro theo vòng, 4 nhịp học, nút Bắt đầu, Đặt lại vòng |
+| <img src="docs/images/screenshots/gop-y-hen-gio-ngu.png" alt="Hẹn giờ ngủ" width="400"><br>Góp ý 6: Hẹn giờ ngủ chọn mức Tắt/15/30/60 phút rồi bấm Bắt đầu | <img src="docs/images/screenshots/gop-y-thanh-pho-lofi.png" alt="Cảnh Thành phố và nhạc Lo-fi" width="400"><br>Góp ý 8, 10: cảnh Thành phố buổi tối, tai nghe phát nhạc Lo-fi chọn bài |
+| <img src="docs/images/screenshots/gop-y-tuyet-roi-phong-ngu.png" alt="Tuyết rơi ở Phòng ngủ" width="400"><br>Góp ý 7 (không làm cảnh mới): cửa sổ Phòng ngủ đã có thời tiết Tuyết rơi | |
 
 **Đợt 2 — sau bản chấm thử 22/11/2026 (sprint S6, S7).** Hai nhóm gửi góp ý theo 3 tiêu chí của đề bài; nhóm trả lời từng ý ngay tại nơi góp ý: Nhóm 3 (Let's Talk) ở issue [#164](https://github.com/CaoLePhucThinh2203/FocuSpace/issues/164) ([trả lời](https://github.com/CaoLePhucThinh2203/FocuSpace/issues/164#issuecomment-7188234516)); Nhóm 4 (PawPass) ở issue [#9 bên PawPass](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/9) ([trả lời](https://github.com/iceruychi-netizen/PawPass-Hosothucung/issues/9#issuecomment-7189142577)) và bản đăng lại trên repo nhóm, issue [#174](https://github.com/CaoLePhucThinh2203/FocuSpace/issues/174).
 
@@ -498,7 +510,7 @@ Chi tiết từng ý (số thứ tự #11–#21): [`received.md` Đợt 2](docs/
 
 | | |
 |:---:|:---:|
-| ![Nhãn nút trên điện thoại](docs/images/screenshots/gop-y-nhan-nut-dien-thoai.webp)<br>Điện thoại (trang tự xoay ngang): nhãn "Âm thanh", "Trang trí", "Âm lượng" | ![Nhãn nút trên tablet](docs/images/screenshots/gop-y-nhan-nut-tablet.webp)<br>Tablet, Sân vườn: nhãn "Âm lượng", "Khung cảnh" |
+| <img src="docs/images/screenshots/gop-y-nhan-nut-dien-thoai.webp" alt="Nhãn nút trên điện thoại" width="520"><br>Điện thoại (trang tự xoay ngang): nhãn "Âm thanh", "Trang trí", "Âm lượng" | <img src="docs/images/screenshots/gop-y-nhan-nut-tablet.webp" alt="Nhãn nút trên tablet" width="220"><br>Tablet, Sân vườn: nhãn "Âm lượng", "Khung cảnh" |
 
 ---
 
@@ -506,7 +518,7 @@ Chi tiết từng ý (số thứ tự #11–#21): [`received.md` Đợt 2](docs/
 
 - [x] **Source code trên GitHub** — repository public: https://github.com/CaoLePhucThinh2203/FocuSpace
 - [x] **README.md** bao gồm: hướng dẫn cài đặt, tổng quan project, danh sách tính năng có screenshots, ERD
-- [x] **Video demo trên YouTube** — https://www.youtube.com/watch?v=9J9uekvG_xA (≤ 10 phút, ≥ 720p, không để private)
+- [x] **Video demo trên YouTube** — Desktop: https://youtu.be/Db-_b0yQZ2o · Mobile: https://youtu.be/tEsC3qfGHwo (≤ 10 phút, ≥ 720p, không để private)
 - [x] **Self-Report** — mỗi thành viên đã commit file vào `docs/self-reports/`
 
 ---
