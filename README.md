@@ -7,7 +7,7 @@
 | **Tên nhóm** | Nhóm 2 |
 | **Tên dự án** | FocuSpace |
 | **GitHub Repository** | https://github.com/CaoLePhucThinh2203/FocuSpace |
-| **Video Demo** | https://www.youtube.com/watch?v=9J9uekvG_xA |
+| **Video Demo** | Desktop: https://youtu.be/Db-_b0yQZ2o · Mobile: https://youtu.be/tEsC3qfGHwo |
 | **Ngày nộp** | 18/11/2026 |
 
 ### Thành viên nhóm
@@ -518,7 +518,7 @@ Chi tiết từng ý (số thứ tự #11–#21): [`received.md` Đợt 2](docs/
 
 - [x] **Source code trên GitHub** — repository public: https://github.com/CaoLePhucThinh2203/FocuSpace
 - [x] **README.md** bao gồm: hướng dẫn cài đặt, tổng quan project, danh sách tính năng có screenshots, ERD
-- [x] **Video demo trên YouTube** — https://www.youtube.com/watch?v=9J9uekvG_xA (≤ 10 phút, ≥ 720p, không để private)
+- [x] **Video demo trên YouTube** — Desktop: https://youtu.be/Db-_b0yQZ2o · Mobile: https://youtu.be/tEsC3qfGHwo (≤ 10 phút, ≥ 720p, không để private)
 - [x] **Self-Report** — mỗi thành viên đã commit file vào `docs/self-reports/`
 
 ---
