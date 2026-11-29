@@ -334,7 +334,7 @@ Trước khi tối ưu, nhóm đo hai trang có vấn đề là Căn phòng và 
 
 | | |
 |:---:|:---:|
-| ![Lighthouse /room trước tối ưu](docs/images/screenshots/lighthouse-truoc-room.png)<br>`/room` trước tối ưu | ![Lighthouse /library trước tối ưu](docs/images/screenshots/lighthouse-truoc-library.png)<br>`/library` trước tối ưu |
+| <img src="docs/images/screenshots/lighthouse-truoc-room.png" alt="Lighthouse /room trước tối ưu" width="400"><br>`/room` trước tối ưu | <img src="docs/images/screenshots/lighthouse-truoc-library.png" alt="Lighthouse /library trước tối ưu" width="400"><br>`/library` trước tối ưu |
 
 **Các vấn đề đã xác định và cách khắc phục:**
 
@@ -371,12 +371,12 @@ So với trước tối ưu (cùng đo trên desktop): `/room` Performance 60 �
 
 | | |
 |:---:|:---:|
-| ![Desktop /](docs/images/screenshots/lighthouse-sau-desktop-home.png)<br>Desktop `/` | ![Desktop /room](docs/images/screenshots/lighthouse-sau-desktop-room.png)<br>Desktop `/room` |
-| ![Desktop /library](docs/images/screenshots/lighthouse-sau-desktop-library.png)<br>Desktop `/library` | ![Desktop /account](docs/images/screenshots/lighthouse-sau-desktop-account.png)<br>Desktop `/account` |
-| ![Desktop /stats](docs/images/screenshots/lighthouse-sau-desktop-stats.png)<br>Desktop `/stats` | ![Desktop /about](docs/images/screenshots/lighthouse-sau-desktop-about.png)<br>Desktop `/about` |
-| ![Mobile /](docs/images/screenshots/lighthouse-sau-mobile-home.png)<br>Mobile `/` | ![Mobile /room](docs/images/screenshots/lighthouse-sau-mobile-room.png)<br>Mobile `/room` |
-| ![Mobile /library](docs/images/screenshots/lighthouse-sau-mobile-library.png)<br>Mobile `/library` | ![Mobile /stats](docs/images/screenshots/lighthouse-sau-mobile-stats.png)<br>Mobile `/stats` |
-| ![Mobile /account](docs/images/screenshots/lighthouse-sau-mobile-account.png)<br>Mobile `/account` | ![Mobile /about](docs/images/screenshots/lighthouse-sau-mobile-about.png)<br>Mobile `/about` |
+| <img src="docs/images/screenshots/lighthouse-sau-desktop-home.png" alt="Desktop /" width="400"><br>Desktop `/` | <img src="docs/images/screenshots/lighthouse-sau-desktop-room.png" alt="Desktop /room" width="400"><br>Desktop `/room` |
+| <img src="docs/images/screenshots/lighthouse-sau-desktop-library.png" alt="Desktop /library" width="400"><br>Desktop `/library` | <img src="docs/images/screenshots/lighthouse-sau-desktop-account.png" alt="Desktop /account" width="400"><br>Desktop `/account` |
+| <img src="docs/images/screenshots/lighthouse-sau-desktop-stats.png" alt="Desktop /stats" width="400"><br>Desktop `/stats` | <img src="docs/images/screenshots/lighthouse-sau-desktop-about.png" alt="Desktop /about" width="400"><br>Desktop `/about` |
+| <img src="docs/images/screenshots/lighthouse-sau-mobile-home.png" alt="Mobile /" width="400"><br>Mobile `/` | <img src="docs/images/screenshots/lighthouse-sau-mobile-room.png" alt="Mobile /room" width="400"><br>Mobile `/room` |
+| <img src="docs/images/screenshots/lighthouse-sau-mobile-library.png" alt="Mobile /library" width="400"><br>Mobile `/library` | <img src="docs/images/screenshots/lighthouse-sau-mobile-stats.png" alt="Mobile /stats" width="400"><br>Mobile `/stats` |
+| <img src="docs/images/screenshots/lighthouse-sau-mobile-account.png" alt="Mobile /account" width="400"><br>Mobile `/account` | <img src="docs/images/screenshots/lighthouse-sau-mobile-about.png" alt="Mobile /about" width="400"><br>Mobile `/about` |
 
 **Vì sao Performance trên mobile còn 82–83:**
 
